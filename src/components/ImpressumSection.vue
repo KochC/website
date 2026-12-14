@@ -18,7 +18,7 @@ function openMail() {
       <div class="impressum-grid">
         <div class="impressum-card">
           <h3>{{ t('impressum.info_title') }}</h3>
-          <p>Christopher Koch<br />Frankfurter Landstr. 243<br />Darmstadt</p>
+          <p>Christopher Koch<br />Gartenstraße 22<br />72419 Neufra</p>
         </div>
 
         <div class="impressum-card">
