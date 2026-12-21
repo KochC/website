@@ -110,16 +110,18 @@ Highlights:
 
 ### Sundown
 
-A bedside sunset light: warm light, then deep red, then dark. Collects no data, works fully offline.
+A bedside sunset light: warm light, then deep red, then dark. Preview any style in 20 seconds. Collects no data, works fully offline.
 
 - App Store: https://apps.apple.com/us/app/sundown-sleep-light/id6807182599
-- Platforms: iPhone, iOS 18 or later, Lifestyle, Gentle warm-to-red-to-dark sunset using your screen and rear light, Preset lengths plus a one-tap "+10 min" extension, Optional bedtime reminder notification — it only reminds you, it never starts a sunset on its own, No account, no ads, no analytics — works fully offline
+- Platforms: iPhone, iOS 18 or later, Lifestyle, Gentle warm-to-red-to-dark sunset using your screen and rear light, Preset lengths plus a one-tap "+10 min" extension, Preview every sunset style for 20 seconds before choosing it — free, including the Pro styles, Optional bedtime reminder notification — it only reminds you, it never starts a sunset on its own, No account, no ads, no analytics — works fully offline
 
 Highlights:
 - Gentle warm-to-red-to-dark sunset using your screen and rear light
 - Preset lengths plus a one-tap "+10 min" extension
+- Preview every sunset style for 20 seconds before choosing it — free, including the Pro styles
+- Battery-aware: the wall glow eases off at low battery and the sunset ends safely before the phone can run flat
 - Optional bedtime reminder notification — it only reminds you, it never starts a sunset on its own
-- Sundown Pro adds Shortcuts/Siri Start, custom sunset profiles (Gentle, Deep Red, Long Evening), and custom extension lengths from 3–30 minutes
+- Sundown Pro adds Shortcuts/Siri Start, three extra sunset styles (Gentle, Deep Red, Long Evening), custom extension lengths from 3–30 minutes, and dimming one HomeKit room light
 - No account, no ads, no analytics — works fully offline
 
 - Privacy: https://koch.codes/apps/sundown/privacy.html
