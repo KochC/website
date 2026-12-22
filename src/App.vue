@@ -5,6 +5,7 @@ import HeroSection from './components/HeroSection.vue'
 import AboutSection from './components/AboutSection.vue'
 import ExperienceSection from './components/ExperienceSection.vue'
 import PublicationsSection from './components/PublicationsSection.vue'
+import SoftwareSection from './components/SoftwareSection.vue'
 import AwardsSection from './components/AwardsSection.vue'
 import CertificationsSection from './components/CertificationsSection.vue'
 import ImpressumSection from './components/ImpressumSection.vue'
@@ -27,6 +28,7 @@ function toggleLocale() {
             <a href="#about">{{ t('nav.about') }}</a>
             <a href="#experience">{{ t('nav.experience') }}</a>
             <a href="#publications">{{ t('nav.publications') }}</a>
+            <a href="#software">{{ t('nav.software') }}</a>
             <a href="#impressum">{{ t('nav.impressum') }}</a>
           </div>
           <button class="lang-toggle" @click="toggleLocale" :title="locale === 'de' ? 'Switch to English' : 'Zu Deutsch wechseln'">
@@ -55,6 +57,7 @@ function toggleLocale() {
       <AboutSection />
       <ExperienceSection />
       <PublicationsSection />
+      <SoftwareSection />
       <AwardsSection />
       <CertificationsSection />
       <ImpressumSection />
