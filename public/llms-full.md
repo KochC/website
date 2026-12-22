@@ -58,6 +58,7 @@ Focus: building reliable, scalable, and maintainable systems — from embedded d
 
 ## Publications
 
+- arXiv:2612.33645 (Dec 2026) — "Beyond Verified Code: Residual Proof Admission for Agentic Engineering" — Christopher Koch — https://arxiv.org/abs/2612.33645
 - arXiv:2606.16649 (Jun 2026) — "The Integrator Advantage: Controlled Agentic AI for Small and Medium-Sized Companies" — Christopher Koch, Joshua A. Wellbrock — https://arxiv.org/abs/2606.16649
 - arXiv:2605.20456 (May 2026) — "Agentic Agile-V: From Vibe Coding to Verified Engineering in Software and Hardware Development" — Christopher Koch — https://arxiv.org/abs/2605.20456
 - arXiv:2605.06713 (May 2026) — "Agentic AI and the Industrialization of Cyber Offense: Forecast, Consequences, and Defensive Priorities for Enterprises and the Mittelstand" — Christopher Koch — https://arxiv.org/abs/2605.06713

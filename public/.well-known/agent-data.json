@@ -159,6 +159,14 @@
   ],
   "publications": [
     {
+      "id": "arXiv:2612.33645",
+      "date": "Dec 2026",
+      "title": "Beyond Verified Code: Residual Proof Admission for Agentic Engineering",
+      "authors": "Christopher Koch",
+      "url": "https://arxiv.org/abs/2612.33645",
+      "abstract": "https://arxiv.org/pdf/2612.33645"
+    },
+    {
       "id": "arXiv:2606.16649",
       "date": "Jun 2026",
       "title": "The Integrator Advantage: Controlled Agentic AI for Small and Medium-Sized Companies",

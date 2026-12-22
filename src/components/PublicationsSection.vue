@@ -5,6 +5,19 @@ const { t, locale } = useI18n()
 
 const publications = [
   {
+    id: 'arXiv:2612.33645',
+    date_de: 'Dezember 2026',
+    date_en: 'December 2026',
+    subjects: 'cs.SE — cs.LO',
+    authors: 'Christopher Koch',
+    pages: '10 pages, 1 figure, 8 tables',
+    title: 'Beyond Verified Code: Residual Proof Admission for Agentic Engineering',
+    abstract_de: 'Ein beweisproduzierender Agent kann einen Verifier erfüllen und dabei weniger etablieren, als die freigegebene Anforderung verlangt. Residual Proof Admission (RPA) kombiniert bereichsausgerichtete bedingte Zertifikate über eine feste Betriebsdomäne und liefert die verbotenen Ergebnisse, die diese nicht ausschließen. Wir charakterisieren Adäquatheit, Reparatur, Anforderungstransport und den exakten Verlust der Adäquatheit bei Zertifikatsentzug. Exclusion-Support-Mengen identifizieren minimale Entzugs-Schnitte; gemeinsame Checker-Abhängigkeiten werden als gemeinsame Ursachen behandelt, nicht als unabhängige Evidenz. Eine endliche Implementierung stimmt mit einem separaten implementierungsaufzählenden Orakel über 425.984 Konfigurationen überein. Weitere 786.432 Entzugskonfigurationen validieren den Support-Index, einschließlich 160.356 Prüfungen der Schnitt-Charakterisierung ab adäquaten Baselines. Ein SMT-LIB-Prototyp führt 123 Abfragen mit Z3 auf 23 konstruierten Ausdrucksfällen und vier Diagnosen aus. Alle 27 lokalen Vertragsprüfungen für die 23 Hauptfälle bestehen, dennoch verletzen neun Programme ihre Anforderungen; RPA weist diese Fälle zurück und identifiziert separat fünf korrekte Programme mit unzureichender Evidenz. Ganzzahlfälle verwenden unbeschränkte Arithmetik statt endlicher Lookup-Tabellen. Wir behalten getrennte Trust-Eligibility- und Effect-Authorization-Prüfungen bei und modellieren verlorene Bestätigungen, ohne eine netzwerkübergreifende atomare Transaktion anzunehmen. Der Beitrag ist eine änderungsbewusste, residual-erzeugende Evidenzschnittstelle, keine neue Beweislogik. Die Experimente belegen keine native Code-Verifikation, Produktionsdurchsetzung oder Vorteile bei industriellen Aufgaben.',
+    abstract_en: 'A proof-producing agent may satisfy a verifier while establishing less than the approved requirement demands. Residual Proof Admission (RPA) combines scope-aligned conditional certificates over a fixed operating domain and returns the forbidden outcomes they do not exclude. We characterize adequacy, repair, requirement transport, and exact loss of adequacy under certificate withdrawal. Exclusion-support sets identify minimal withdrawal cuts; shared checker dependencies are treated as common causes, not independent evidence. A finite implementation agrees with a separate implementation-enumerating oracle on 425,984 configurations. A further 786,432 withdrawal configurations validate the support index, including 160,356 checks of the cut characterization from adequate baselines. An SMT-LIB prototype executes 123 queries with Z3 on 23 constructed expression-level cases and four diagnostics. All 27 local contract checks for the 23 main cases pass, yet nine programs violate their requirements; RPA rejects those cases and separately identifies five correct programs with insufficient evidence. Integer cases use unbounded arithmetic rather than finite lookup tables. We retain separate trust-eligibility and effect-authorization checks, and model lost acknowledgments without assuming a cross-network atomic transaction. The contribution is a change-aware, residual-producing evidence interface, not a new proof logic. The experiments do not establish native-code verification, production enforcement, or benefits on industrial tasks.',
+    url_pdf: 'https://arxiv.org/pdf/2612.33645',
+    url_abs: 'https://arxiv.org/abs/2612.33645',
+  },
+  {
     id: 'arXiv:2606.16649',
     date_de: 'Juni 2026',
     date_en: 'June 2026',

@@ -19,6 +19,7 @@ const de = {
     about: 'Über mich',
     experience: 'Erfahrung',
     publications: 'Publikationen',
+    software: 'Software',
     impressum: 'Impressum',
   },
   hero: {
@@ -157,6 +158,16 @@ const de = {
     subtitle: 'Aktuelle Forschung im Bereich Agentic AI, Cybersicherheit und KI-gestütztes Engineering',
     link_label: 'PDF ansehen →',
   },
+  software: {
+    title: 'Software',
+    subtitle: 'Open Source, an dem ich baue, und ausgewählte Apps — alles lokal gedacht, wo es möglich ist.',
+    open_source_title: 'Open Source',
+    apps_title: 'Apps',
+    oss_badge: 'Open Source',
+    app_badge: 'App',
+    github_link: 'Alles auf GitHub →',
+    all_apps_link: 'Alle Apps →',
+  },
   awards: {
     title: 'Auszeichnungen',
   },
@@ -186,6 +197,7 @@ const en = {
     about: 'About',
     experience: 'Experience',
     publications: 'Publications',
+    software: 'Software',
     impressum: 'Legal Notice',
   },
   hero: {
@@ -323,6 +335,16 @@ const en = {
     title: 'Publications',
     subtitle: 'Current research in Agentic AI, cybersecurity, and AI-augmented engineering',
     link_label: 'View PDF →',
+  },
+  software: {
+    title: 'Software',
+    subtitle: 'Open source I build on, plus a selection of my apps — local-first wherever possible.',
+    open_source_title: 'Open Source',
+    apps_title: 'Apps',
+    oss_badge: 'Open Source',
+    app_badge: 'App',
+    github_link: 'All on GitHub →',
+    all_apps_link: 'All apps →',
   },
   awards: {
     title: 'Awards',

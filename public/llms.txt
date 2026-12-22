@@ -2,7 +2,7 @@
 
 > Personal website of Christopher Koch: Lead Engineer @ M-Trust™ (Merck Group) and independent Agentic AI researcher. Background across embedded systems/firmware, cloud architecture (AWS, Azure, Palantir Foundry), cryptography & secure systems, and agentic AI research (multi-agent systems, AI governance, AI-augmented engineering).
 
-This site is a Vue 3 single-page application. All page content below is provided here in plain text for LLMs and agents that cannot execute JavaScript. The canonical, human-facing version of the same content is rendered at https://koch.codes/ (sections: #about, #experience, #publications, #awards, #certifications, #impressum).
+This site is a Vue 3 single-page application. All page content below is provided here in plain text for LLMs and agents that cannot execute JavaScript. The canonical, human-facing version of the same content is rendered at https://koch.codes/ (sections: #about, #experience, #publications, #software, #awards, #certifications, #impressum).
 
 ## Contact & Profiles
 
@@ -54,6 +54,7 @@ Languages: German (native), English (fluent, C1), French (elementary).
 
 Research in Agentic AI, cybersecurity, and AI-augmented engineering:
 
+- arXiv:2612.33645 (Dec 2026) — "Beyond Verified Code: Residual Proof Admission for Agentic Engineering" — Christopher Koch — https://arxiv.org/abs/2612.33645
 - arXiv:2606.16649 (Jun 2026) — "The Integrator Advantage: Controlled Agentic AI for Small and Medium-Sized Companies" — Christopher Koch, Joshua A. Wellbrock — https://arxiv.org/abs/2606.16649
 - arXiv:2605.20456 (May 2026) — "Agentic Agile-V: From Vibe Coding to Verified Engineering in Software and Hardware Development" — Christopher Koch — https://arxiv.org/abs/2605.20456
 - arXiv:2605.06713 (May 2026) — "Agentic AI and the Industrialization of Cyber Offense: Forecast, Consequences, and Defensive Priorities for Enterprises and the Mittelstand" — Christopher Koch — https://arxiv.org/abs/2605.06713
@@ -61,6 +62,25 @@ Research in Agentic AI, cybersecurity, and AI-augmented engineering:
 - arXiv:2604.05229 (Apr 2026) — "From Governance Norms to Enforceable Controls: A Layered Translation Method for Runtime Guardrails in Agentic AI" — Christopher Koch — https://arxiv.org/abs/2604.05229
 - arXiv:2603.29681 (Mar 2026) — "Beyond the Steeper Curve: AI-Mediated Metacognitive Decoupling and the Limits of the Dunning-Kruger Metaphor" — Christopher Koch — https://arxiv.org/abs/2603.29681
 - arXiv:2602.20684 (Feb 2026) — "Agile V: A Compliance-Ready Framework for AI-Augmented Engineering — From Concept to Audit-Ready Delivery" — Christopher Koch, Joshua Andreas Wellbrock — https://arxiv.org/abs/2602.20684
+
+## Software
+
+Open source I build on, plus a selection of my apps:
+
+**Open Source**
+
+- Agile V™ Agent Skills — https://github.com/Agile-V/agile_v_skills — Open-source skills library for traceable requirements, independent verification, human approval gates and audit evidence in AI-assisted engineering. Supports Claude Code, Cursor, VS Code and GitHub Copilot; GxP-aware. CC BY-SA 4.0.
+- opencode-llm-proxy — https://github.com/KochC/opencode-llm-proxy — Local OpenCode-backed LLM gateway for OpenAI, Anthropic, Gemini and Responses API formats, with streaming and tool/function calling. MIT, npm package.
+- DPS-150 Python Library — https://github.com/KochC/DPS-150-python-library — Pure Python async/await library for the FNIRSI DPS-150 programmable power supply over serial.
+- DPS-150 macOS UI — https://github.com/KochC/DPS-150-OSX-UI — Native macOS app for controlling the FNIRSI DPS-150 power supply over serial.
+
+**Apps**
+
+- Cronlet — https://koch.codes/apps/cronlet/ — Run Shortcuts on a schedule — in 45 minutes, every hour, or weekdays at 17:00. Local, private, no account.
+- FreeSlots — https://koch.codes/apps/freeslots/ — Turns calendars into clean, shareable availability — without exposing event details.
+- Sundown — https://koch.codes/apps/sundown/ — A bedside sunset light: warm light, then deep red, then dark.
+- DropRoute — https://koch.codes/apps/droproute/ — Save any file from the share sheet into your favorite Files folders with one tap.
+- Isolo Cutout — https://koch.codes/apps/isolo/ — Lift any object out of a photo on your iPhone and keep it as a transparent PNG. No account, no uploads, no ads.
 
 ## Awards
 
